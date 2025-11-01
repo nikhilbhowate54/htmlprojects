@@ -1,0 +1,74 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .con {
+        width: 80%;
+        display: flex;
+
+        height: 400px;
+        /* background-color: lavenderblush; */
+        gap: 10px;
+      }
+      .largeImg {
+        height: 400px;
+        border-top-left-radius: 40px;
+        border-bottom-left-radius: 40px;
+        width: 43%;
+        background-repeat: no-repeat;
+        background-size: auto;
+        background-position: -50px -350px;
+        background-image: url(https://a0.muscache.com/im/pictures/a5b4a338-f220-4532-9642-5de873482453.jpg?im_w=960);
+      }
+      .smallImg {
+        width: 52%;
+        height: 100%;
+        display: grid;
+        gap: 10px;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+      }
+      .img {
+        background-size: cover;
+        background-image: url(https://a0.muscache.com/im/pictures/a5b4a338-f220-4532-9642-5de873482453.jpg?im_w=960);
+      }
+      .img2 {
+        background-size: cover;
+        background-image: url(https://a0.muscache.com/im/pictures/a5b4a338-f220-4532-9642-5de873482453.jpg?im_w=960);
+        border-top-right-radius: 40px;
+      }
+      .img4 {
+        background-size: cover;
+        background-image: url(https://a0.muscache.com/im/pictures/a5b4a338-f220-4532-9642-5de873482453.jpg?im_w=960);
+        border-bottom-right-radius: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        align-items: end;
+        position: relative;
+      }
+      .img4 button {
+        position: absolute;
+        bottom: 30px;
+        right: 40px;
+      }
+    </style>
+  </head>
+  <body style="display: flex; justify-content: center; align-items: center">
+    <div class="con">
+      <div class="largeImg"></div>
+      <div class="smallImg">
+        <div class="img">1</div>
+        <div class="img2">2</div>
+        <div class="img">3</div>
+        <div class="img4">
+            
+            <button>Lorem, ipsum dolor.</button>
+           
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
